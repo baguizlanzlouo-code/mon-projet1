@@ -1,0 +1,114 @@
+body{
+   background-color:  black;
+   padding: 0;
+   margin: 0;
+   margin-bottom: -95%;
+}
+header h1{
+    color: blue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    float: left;
+}
+header nav ul{
+    float: left;
+    display: flex;
+    gap: 15px;
+    padding-left: 4em;
+    padding-top: 1rem;
+}
+header nav ul li{
+    list-style: none;
+}
+header nav ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+header nav ul li a:hover{
+    text-decoration: underline;
+    text-underline-offset: 15px;
+    color: blue;
+}
+header .nav2 ul {
+    display: flex;
+    justify-content: end;
+    gap: 2rem;
+    padding-right: 25px;
+    padding-top: 1.7rem;
+}
+.fa-solid.fa-magnifying-glass{
+    color:white; 
+}
+.fa-solid.fa-bell{
+    color: white;
+}
+.first h1{
+    color: white;
+    font-size: 75px;
+    position: relative;
+    top: -10.5em;
+    padding-left: 45px;
+}
+.first{
+    height: 50%;
+}
+.first p{
+    color: white;
+    font-size: 35px;
+    position: relative;
+    top: -21.5em;
+}
+.first form button{
+    background-color: blue;
+    font-size: 35px;
+    border:none;
+    border-radius: 5px;
+    position: relative;
+    top: -45.5rem;
+}
+.tendances h1{
+    color: white;
+}
+.tendances{
+    position: relative;
+    top: -25rem;
+}
+.actus h1{
+    color: white;
+}
+.actus{
+    position: relative;
+    top: -25rem;
+}
+footer{
+    position: relative;
+    top: -20rem;
+}
+footer p{
+    color: white;
+    margin-left: 295px;
+    position: relative;
+}
+.a{
+    float: left;
+    
+}
+.b{
+    float: left;
+    margin-left: 60px;
+}
+.c{
+    float: left;
+    margin-left: 60px;
+}
+.d{
+    float: left;
+    margin-left: 60px;
+}
+p{
+    color: white;
+   
+    
+}
+hr{
+    width: 100%;
+}
